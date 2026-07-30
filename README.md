@@ -1,1 +1,1 @@
-# C-by-Striker
+# C++-by-Striker
